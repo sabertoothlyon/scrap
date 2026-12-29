@@ -6,3 +6,5 @@ A buggy racer: three laps, five scavengers, one teal buggy. Near misses and drif
 - Touch steering with auto-throttle
 
 Live: https://sabertoothlyon.github.io/scrap/
+
+Themes: pick Original, Pirate, Vice Sunset, or Vessel Ops from the Theme menu at the top (saved between visits).

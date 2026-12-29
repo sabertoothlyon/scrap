@@ -1,1 +1,8 @@
-# scrap
+# Scrap Canyon
+
+A buggy racer: three laps, five scavengers, one teal buggy. Near misses and drifts refill nitro.
+
+- WASD/arrows drive, Space nitro, P pause, R reset
+- Touch steering with auto-throttle
+
+Live: https://sabertoothlyon.github.io/scrap/

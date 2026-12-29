@@ -1,5 +1,6 @@
-![Scrap Canyon](https://raw.githubusercontent.com/sabertoothlyon/portfolio/master/images/scrap.jpg)
 # Scrap Canyon
+
+![Scrap Canyon](https://raw.githubusercontent.com/sabertoothlyon/portfolio/master/images/scrap.jpg)
 
 A buggy racer: three laps, five scavengers, one teal buggy. Near misses and drifts refill nitro.
 
